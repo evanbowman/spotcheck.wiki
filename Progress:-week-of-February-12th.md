@@ -24,5 +24,6 @@ Over the past week we have developed the functionality of the application in a n
 <a href="http://imgur.com/Y6428ZJ"><img src="http://i.imgur.com/Y6428ZJ.gif" title="source: imgur.com" /></a>
 
 * Our revised spot segmentation algorithm does a better job at extracting spots from the datasets:
+
 <a href="http://imgur.com/Nsox6UY"><img src="http://i.imgur.com/Nsox6UY.png" title="source: imgur.com" /></a>
 <a href="http://imgur.com/kb1mRe3"><img src="http://i.imgur.com/kb1mRe3.png" title="source: imgur.com" /></a>
