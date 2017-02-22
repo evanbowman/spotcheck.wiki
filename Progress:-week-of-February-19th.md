@@ -2,6 +2,8 @@
 This week we have implemented the following:
 
 1. Improved table visuals, and made them sortable by column
+2. Added help buttons to the ROI and threshold pages
+3. Users can specify initial row and initial column on the ROI page, for cases where they want to select a smaller subset of the data.
 
 # Visual examples of above features
 
