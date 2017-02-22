@@ -10,3 +10,7 @@ This week we have implemented the following:
 * Prettier, sortable tables:
 
 <a href="http://imgur.com/sijtXPx"><img src="http://i.imgur.com/sijtXPx.gif" title="source: imgur.com" /></a>
+
+* Start row, start col:
+
+<a href="http://imgur.com/o9qxKcM"><img src="http://i.imgur.com/o9qxKcM.png" title="source: imgur.com" /></a>
