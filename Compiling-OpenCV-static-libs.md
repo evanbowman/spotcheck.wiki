@@ -6,6 +6,10 @@ make -j8
 ```
 
 Make sure that you remove whatever shared OpenCV libs you have on your system (e.g. brew remove opencv, etc.), and then:
+
 ```bash
+# Note: `make install` is not easily reversible! If you want to reinstall the brew version of OpenCV with the  
+# dylibs you have to go to /usr/local/lib/ and remove libopencv*.a, and you may have to use the force option
+# in brew to properly symlink if you didn't delete absolutely everything created by make install.
 make install
 ```
