@@ -1,1 +1,1 @@
-TODO
+After loading your .tiff and .gal data into spotCheck, your image will be displayed. Input the dimensions of your grid, and use click and drag to delineate the spots you are interested in. You do not have to select all of the spots. For example if you were interested in only one spot, select a 1x1 grid, and select the spot of your choice. 
